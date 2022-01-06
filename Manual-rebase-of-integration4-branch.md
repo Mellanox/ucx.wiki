@@ -9,3 +9,4 @@ The procedure to rebase manually is:
 1. Rebase integration4 manually on top of openucx/ucx master branch
 1. Make sure the code compiles and basic tests pass (depending on rebase scope)
 1. Force-push the changes to integration4 in Mellanox/ucx fork
+1. (Optional) Re-run the failed Azure rebase job to make sure it can pass now
