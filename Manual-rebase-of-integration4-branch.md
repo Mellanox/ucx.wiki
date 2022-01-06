@@ -1,5 +1,6 @@
 The integration4 branch in Mellanox/ucx fork is being rebased automatically by an [Azure pipeline](https://dev.azure.com/ucfconsort/ucx/_build?definitionId=25&_a=summary) job.
 In case of a rebase failure, there will by an email notification, and the branch tip will not change.
+> NOTE: Please open the link above to view job results. Sometimes the link from email is not accessible.
 
 The procedure to rebase manually is:
 1. Create a backup tag for integration4 head, and push it to github.com/Mellanox/ucx repo.
